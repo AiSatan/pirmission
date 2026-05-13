@@ -21,7 +21,37 @@ Pi extension that replaces the bash tool with permission-gated execution and exa
   - if `timeout` is passed: used as command timeout in seconds
   - if omitted: default `30` seconds
 
-- test directly from git: `pi -e git:git@github.com:AiSatan/pirmission.git`
+## Install
+
+Persistent global install:
+
+```bash
+pi install git:git@github.com:AiSatan/pirmission.git
+```
+
+Persistent project-local install:
+
+```bash
+pi install -l git:git@github.com:AiSatan/pirmission.git
+```
+
+Temporary one-run test:
+
+```bash
+pi -e git:git@github.com:AiSatan/pirmission.git
+```
+
+To publish through npm, remove any uncommitted secrets or local files, then publish:
+
+```bash
+npm publish
+```
+
+Install from npm after publishing:
+
+```bash
+pi install npm:pirmission-bash-guard
+```
 
 ## Notes
 
