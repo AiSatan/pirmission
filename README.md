@@ -26,19 +26,25 @@ Pi extension that replaces the bash tool with permission-gated execution and exa
 Persistent global install:
 
 ```bash
-pi install git:git@github.com:AiSatan/pirmission.git
+pi install npm:pirmission-bash-guard
 ```
 
 Persistent project-local install:
 
 ```bash
-pi install -l git:git@github.com:AiSatan/pirmission.git
+pi install -l npm:pirmission-bash-guard
 ```
 
 Temporary one-run test:
 
 ```bash
-pi -e git:git@github.com:AiSatan/pirmission.git
+pi -e npm:pirmission-bash-guard
+```
+
+You can also install directly from GitHub:
+
+```bash
+pi install git:git@github.com:AiSatan/pirmission.git
 ```
 
 ## Notes
